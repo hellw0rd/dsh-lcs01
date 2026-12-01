@@ -1,21 +1,21 @@
 {
   "name": "dsh-lcs01",
-  "version": "1.0.1",
-  "description": "YG 执行单元插件",
+  "version": "1.0.2",
+  "private": true,
   "type": "module",
+  "main": "lib/index.js",
   "license": "MIT",
-  "keywords": [
-    "dsh",
-    "dsh-plugin",
-    "assistant"
-  ],
-  "dsh": {
-    "bundle": "plugin.js",
-    "kind": "profile",
-    "profile": {
-      "id": "lcs01",
-      "name": "lcs01",
-      "version": "1.0.1"
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0-0" },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "执行单元", "en": "Exec Unit" },
+    "icon": "robot",
+    "wants": ["draft"],
+    "contributes": {
+      "composer.actions": [
+        { "id": "lcs01-echo", "label": { "zh": "lcs01 回显", "en": "lcs01 echo" }, "icon": "chat" }
+      ]
     }
   }
 }

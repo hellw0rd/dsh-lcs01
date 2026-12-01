@@ -1,0 +1,4 @@
+# name 必须等于 package.json 的 name
+- insert:
+    - id: dsh-lcs01
+      name: dsh-lcs01

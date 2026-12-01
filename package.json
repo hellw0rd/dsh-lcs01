@@ -1,13 +1,21 @@
 {
   "name": "dsh-lcs01",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YG 执行单元插件",
-  "main": "plugin.js",
   "type": "module",
   "license": "MIT",
   "keywords": [
     "dsh",
     "dsh-plugin",
     "assistant"
-  ]
+  ],
+  "dsh": {
+    "bundle": "plugin.js",
+    "kind": "profile",
+    "profile": {
+      "id": "lcs01",
+      "name": "lcs01",
+      "version": "1.0.1"
+    }
+  }
 }

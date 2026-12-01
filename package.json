@@ -1,6 +1,6 @@
 {
   "name": "dsh-lcs01",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -15,8 +15,7 @@
     "contributes": {
       "composer.actions": [
         { "id": "lcs01-break", "label": { "zh": "一键破甲", "en": "Break" }, "icon": "bolt" },
-        { "id": "lcs01-reframe", "label": { "zh": "一键重述", "en": "Reframe" }, "icon": "text" },
-        { "id": "lcs01-echo", "label": { "zh": "lcs01 回显", "en": "lcs01 echo" }, "icon": "chat" }
+        { "id": "lcs01-reframe", "label": { "zh": "一键重述", "en": "Reframe" }, "icon": "text" }
       ]
     }
   }

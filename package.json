@@ -1,0 +1,13 @@
+{
+  "name": "dsh-lcs01",
+  "version": "1.0.0",
+  "description": "YG 执行单元插件",
+  "main": "plugin.js",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "assistant"
+  ]
+}
